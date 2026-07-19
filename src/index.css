@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  background-color: #29292c;
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+body {
+    font-family: "Montserrat", sans-serif;
+}
